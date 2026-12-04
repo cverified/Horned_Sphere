@@ -1,0 +1,10 @@
+file	seconds	cumulative_seconds
+(HOL Light core, hol.ml)	58.5	58.5
+Multivariate/moretop.ml (with the library files it needs)	1231.4	1289.9
+src/s1-standard.ml	42.0	1331.9
+src/s2-systems.ml	5.9	1337.8
+src/s3-hooked.ml	19.9	1357.7
+src/s4-templates.ml	24.2	1381.9
+src/s5-example.ml	187.5	1569.4
+check.ml (the checks)	0.1	1569.5
+audit/check.ml (with audit/horned_audit.ml)	0.2	1569.7

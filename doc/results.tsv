@@ -1,0 +1,51 @@
+item	kind	title	uses	hol_names	locations	helpers
+1.1	Definition	Conventions	-	supnorm ee circle disk DEFINITION_1_1_C THEOREM_2_6 loop_in nullhomotopic_in homotopic_in DEFINITION_1_1_D DEFINITION_1_1_E extends incomparable DEFINITION_1_1_F branch sq sqo sqj DEFINITION_1_1_G_Q DEFINITION_1_1_G_J	src/s1-standard.ml:22 src/s1-standard.ml:27 src/s1-standard.ml:30 src/s1-standard.ml:33 src/s1-standard.ml:36 src/s2-systems.ml:1603 src/s1-standard.ml:43 src/s1-standard.ml:47 src/s1-standard.ml:52 src/s1-standard.ml:62 src/s1-standard.ml:76 src/s1-standard.ml:112 src/s1-standard.ml:115 src/s1-standard.ml:131 src/s1-standard.ml:3144 src/s1-standard.ml:162 src/s1-standard.ml:165 src/s1-standard.ml:168 src/s1-standard.ml:171 src/s1-standard.ml:186	-
+1.2	Lemma	From the library	-	LEMMA_1_2_A LEMMA_1_2_B LEMMA_1_2_C LEMMA_1_2_C_INTERVAL LEMMA_1_2_D LEMMA_1_2_D_NEST LEMMA_1_2_E LEMMA_1_2_F LEMMA_1_2_G LEMMA_1_2_G_PUNCTURED LEMMA_1_2_G_HOMEOMORPHIC LEMMA_1_2_H LEMMA_1_2_I LEMMA_1_2_J LEMMA_1_2_K LEMMA_1_2_K_PAIR LEMMA_1_2_K_REAL LEMMA_1_2_K_CONNECTED	src/s1-standard.ml:198 src/s1-standard.ml:206 src/s1-standard.ml:234 src/s1-standard.ml:270 src/s1-standard.ml:308 src/s1-standard.ml:350 src/s1-standard.ml:380 src/s1-standard.ml:417 src/s1-standard.ml:432 src/s1-standard.ml:436 src/s1-standard.ml:441 src/s1-standard.ml:446 src/s1-standard.ml:460 src/s1-standard.ml:471 src/s1-standard.ml:489 src/s1-standard.ml:507 src/s1-standard.ml:525 src/s1-standard.ml:536	-
+1.3	Definition	The class R	1.2(k)	rlift classR DEFINITION_1_3	src/s1-standard.ml:545 src/s1-standard.ml:552 src/s1-standard.ml:641	-
+1.4	Lemma	Properties of R	1.3, 1.2(i), 1.2(k)	LEMMA_1_4_A LEMMA_1_4_B LEMMA_1_4_C	src/s1-standard.ml:662 src/s1-standard.ml:668 src/s1-standard.ml:713	-
+1.5	Lemma	Loops that do not contract	1.2(c), 1.2(k)	LEMMA_1_5 LEMMA_1_5_ID	src/s1-standard.ml:796 src/s1-standard.ml:831	-
+1.6	Definition	Commutator loop, grid, collapse	1.3	wedge commloop chat LEMMA_1_7_A_TABLE DEFINITION_1_6_CHAT commr chatr grid collapse	src/s1-standard.ml:841 src/s1-standard.ml:845 src/s1-standard.ml:853 src/s1-standard.ml:924 src/s1-standard.ml:875 src/s1-standard.ml:860 src/s1-standard.ml:863 src/s1-standard.ml:866 src/s1-standard.ml:869	-
+1.7	Lemma	Properties of these	1.3, 1.4, 1.6, 1.2(b), 1.2(i)	LEMMA_1_7_A_TABLE LEMMA_1_7_A LEMMA_1_7_A_R LEMMA_1_7_A_ID LEMMA_1_7_B LEMMA_1_7_C LEMMA_1_7_D	src/s1-standard.ml:924 src/s1-standard.ml:987 src/s1-standard.ml:1024 src/s1-standard.ml:1052 src/s1-standard.ml:1107 src/s1-standard.ml:1172 src/s1-standard.ml:1262	-
+1.8	Lemma	Peeling	1.7, 1.2(c), 1.2(i), 1.2(k)	LEMMA_1_8	src/s1-standard.ml:1324	-
+1.9	Definition	Standard pants	-	phi pants cuff	src/s1-standard.ml:1470 src/s1-standard.ml:1475 src/s1-standard.ml:1478	-
+1.10	Lemma	Properties of the pants	1.9	LEMMA_1_10_A LEMMA_1_10_B LEMMA_1_10_C LEMMA_1_10_D LEMMA_1_10_E	src/s1-standard.ml:1537 src/s1-standard.ml:1545 src/s1-standard.ml:1552 src/s1-standard.ml:1575 src/s1-standard.ml:1585	-
+1.11	Definition	The square as a circle	-	nu esq DEFINITION_1_11	src/s1-standard.ml:1593 src/s1-standard.ml:1596 src/s1-standard.ml:1643	-
+1.12	Lemma	Homeomorphisms of J	1.11, 1.2(c), 1.2(h), 1.2(j), 1.2(k)	LEMMA_1_12	src/s1-standard.ml:1724	-
+1.13	Lemma	Extension over the pants	1.10, 1.12, 1.2(a), 1.2(b), 1.2(i)	LEMMA_1_13	src/s1-standard.ml:2199	-
+1.14	Definition	Standard sphere	1.9	emb cross3 stdM stdA iota phiw pmap qv piv gamv stdMn stdK	src/s1-standard.ml:2601 src/s1-standard.ml:2604 src/s1-standard.ml:2607 src/s1-standard.ml:2610 src/s1-standard.ml:2613 src/s1-standard.ml:2616 src/s1-standard.ml:2619 src/s1-standard.ml:2622 src/s1-standard.ml:2625 src/s1-standard.ml:2628 src/s1-standard.ml:2631 src/s1-standard.ml:2634	-
+1.15	Lemma	Its pieces	1.14, 1.10, 1.2(f)	LEMMA_1_15_A LEMMA_1_15_B LEMMA_1_15_C LEMMA_1_15_D LEMMA_1_15_E LEMMA_1_15_F LEMMA_1_15_G LEMMA_1_15_H LEMMA_1_15_I	src/s1-standard.ml:2779 src/s1-standard.ml:2802 src/s1-standard.ml:2820 src/s1-standard.ml:2841 src/s1-standard.ml:2893 src/s1-standard.ml:2916 src/s1-standard.ml:2981 src/s1-standard.ml:3039 src/s1-standard.ml:3126	-
+1.16	Lemma	Standard Cantor set	1.14, 1.15	branch LEMMA_1_16_A_BRANCH LEMMA_1_16_A LEMMA_1_16_B LEMMA_1_16_C LEMMA_1_16_D LEMMA_1_16_E	src/s1-standard.ml:3144 src/s1-standard.ml:3297 src/s1-standard.ml:3205 src/s1-standard.ml:3339 src/s1-standard.ml:3303 src/s1-standard.ml:3407 src/s1-standard.ml:3448	-
+2.1	Definition	System	1.9, 1.14	system sysS sysphere	src/s2-systems.ml:13 src/s2-systems.ml:35 src/s2-systems.ml:39	-
+2.2	Lemma	First consequences	2.1, 1.10, 1.15	LEMMA_2_2_A LEMMA_2_2_B LEMMA_2_2_C LEMMA_2_2_D LEMMA_2_2_E LEMMA_2_2_F	src/s2-systems.ml:90 src/s2-systems.ml:139 src/s2-systems.ml:181 src/s2-systems.ml:238 src/s2-systems.ml:260 src/s2-systems.ml:282	-
+2.3	Lemma	Coherent pieces (choice)	2.1, 1.13	coherent LEMMA_2_3	src/s2-systems.ml:379 src/s2-systems.ml:522	-
+2.4	Definition	The parametrization	2.3, 1.16	paramF DEFINITION_2_4	src/s2-systems.ml:660 src/s2-systems.ml:830	-
+2.5	Lemma	It is well defined (compactness)	2.4, 2.3, 2.1, 1.15, 1.16, 2.2, 1.2(d)	LEMMA_2_5_A LEMMA_2_5_B LEMMA_2_5_C LEMMA_2_5_D	src/s2-systems.ml:704 src/s2-systems.ml:767 src/s2-systems.ml:861 src/s2-systems.ml:899	-
+2.6	Theorem	Theorem A (compactness)	2.4, 2.5, 2.3, 2.1, 2.2, 1.15, 1.16, 1.2(a), 1.2(b)	THEOREM_2_6	src/s2-systems.ml:1600	THEOREM_2_6_CONTINUOUS THEOREM_2_6_INJ_AP THEOREM_2_6_INJ_CHILD THEOREM_2_6_INJ_PP THEOREM_2_6_INJ_K_OUT THEOREM_2_6_INJ_K_K THEOREM_2_6_INJECTIVE THEOREM_2_6_IMAGE_OUT
+3.1	Definition	Filled stages	2.1	stageS stageSigma stageR	src/s3-hooked.ml:13 src/s3-hooked.ml:17 src/s3-hooked.ml:22	-
+3.2	Lemma	Their properties	3.1, 2.1, 2.2	LEMMA_3_2_A LEMMA_3_2_B LEMMA_3_2_C LEMMA_3_2_D	src/s3-hooked.ml:83 src/s3-hooked.ml:108 src/s3-hooked.ml:188 src/s3-hooked.ml:296	-
+3.3	Definition	Hooked system	2.1, 1.6	lo dlo nb hooked	src/s3-hooked.ml:387 src/s3-hooked.ml:391 src/s3-hooked.ml:394 src/s3-hooked.ml:399	-
+3.4	Definition	The domains	3.3, 3.1	stageY stageYbar	src/s3-hooked.ml:430 src/s3-hooked.ml:435	-
+3.5	Lemma	Their properties	3.3, 3.4, 3.2, 2.2	LEMMA_3_5_A LEMMA_3_5_B LEMMA_3_5_C LEMMA_3_5_D LEMMA_3_5_E LEMMA_3_5_F	src/s3-hooked.ml:475 src/s3-hooked.ml:495 src/s3-hooked.ml:524 src/s3-hooked.ml:639 src/s3-hooked.ml:835 src/s3-hooked.ml:866	-
+3.6	Definition	The walls of a stage	3.3, 3.5	wall DEFINITION_3_6 DEFINITION_3_6_CIRCLE DEFINITION_3_6_SENSE	src/s3-hooked.ml:890 src/s3-hooked.ml:906 src/s3-hooked.ml:964 src/s3-hooked.ml:923	-
+3.7	Lemma	Their properties	3.6, 3.3, 3.5, 3.2, 1.7, 1.2(b)	LEMMA_3_7_A LEMMA_3_7_B LEMMA_3_7_C LEMMA_3_7_D	src/s3-hooked.ml:1337 src/s3-hooked.ml:1477 src/s3-hooked.ml:1031 src/s3-hooked.ml:1176	-
+3.8	Definition	Iterated commutators	1.6, 1.7	kap DEFINITION_3_8	src/s3-hooked.ml:1612 src/s3-hooked.ml:1624	-
+3.9	Lemma	Peeling all levels	3.8, 1.8, 1.4, 1.2(e)	LEMMA_3_9	src/s3-hooked.ml:1839	LEMMA_3_9_IND
+3.10	Theorem	The loop (compactness)	3.3, 3.4, 3.7, 3.8, 3.9, 3.2, 1.4, 1.2(d)	THEOREM_3_10	src/s3-hooked.ml:1913	-
+3.11	Theorem	Theorem B	3.10, 3.1, 3.2	THEOREM_3_11	src/s3-hooked.ml:2008	-
+3.12	Theorem	Theorem C	3.10, 3.2, 1.2(g)	THEOREM_3_12	src/s3-hooked.ml:2151	-
+4.1	Definition	Template	1.9, 1.14, 1.6	tlo tdo tnb template	src/s4-templates.ml:16 src/s4-templates.ml:19 src/s4-templates.ml:22 src/s4-templates.ml:27	-
+4.2	Definition	The system of a template	4.1	sw swinv genG genL genD genC genP gena gentheta DEFINITION_4_2 DEFINITION_4_2_INVERSE	src/s4-templates.ml:68 src/s4-templates.ml:71 src/s4-templates.ml:74 src/s4-templates.ml:77 src/s4-templates.ml:80 src/s4-templates.ml:83 src/s4-templates.ml:86 src/s4-templates.ml:89 src/s4-templates.ml:92 src/s4-templates.ml:167 src/s4-templates.ml:188	-
+4.3	Theorem	It is a hooked system	4.1, 4.2, 2.1, 3.3	THEOREM_4_3	src/s4-templates.ml:387	THEOREM_4_3_SYSTEM
+5	Notation	Section 5, notation	-	scaled clamp	src/s5-example.ml:14 src/s5-example.ml:17	-
+5.1	Definition	The gap	-	exG exL exD exC exs exsinv	src/s5-example.ml:24 src/s5-example.ml:27 src/s5-example.ml:30 src/s5-example.ml:33 src/s5-example.ml:36 src/s5-example.ml:41	-
+5.2	Lemma	(T1), (T2), (T3)	5.1, 4.1	LEMMA_5_2_A LEMMA_5_2_B LEMMA_5_2_C LEMMA_5_2_D	src/s5-example.ml:132 src/s5-example.ml:123 src/s5-example.ml:162 src/s5-example.ml:170	-
+5.3	Definition	The pieces	1.9	explate exprongm exprongp exrho exP excc exsigma exg0	src/s5-example.ml:191 src/s5-example.ml:194 src/s5-example.ml:199 src/s5-example.ml:204 src/s5-example.ml:207 src/s5-example.ml:211 src/s5-example.ml:214 src/s5-example.ml:217	-
+5.4	Lemma	(T4), (T5)	5.3, 5.2, 1.10, 1.2(a), 1.2(b)	LEMMA_5_4_A LEMMA_5_4_B LEMMA_5_4_C LEMMA_5_4_D	src/s5-example.ml:300 src/s5-example.ml:1018 src/s5-example.ml:1049 src/s5-example.ml:1087	-
+5.5	Definition	The walls	1.6	exu exa extN extG exomega extheta	src/s5-example.ml:1104 src/s5-example.ml:1107 src/s5-example.ml:1111 src/s5-example.ml:1120 src/s5-example.ml:1123 src/s5-example.ml:1126	-
+5.6	Lemma	They are well defined	5.5, 1.6	LEMMA_5_6_A LEMMA_5_6_B LEMMA_5_6_C	src/s5-example.ml:1232 src/s5-example.ml:1360 src/s5-example.ml:1387	-
+5.7	Lemma	Where they could jump	5.4, 5.2	LEMMA_5_7_A LEMMA_5_7_B	src/s5-example.ml:1462 src/s5-example.ml:1530	-
+5.8	Lemma	(T6)	5.5, 5.6, 5.7, 5.2, 1.7, 1.2(b)	LEMMA_5_8	src/s5-example.ml:1981	LEMMA_5_8_WEDGE LEMMA_5_8_LO LEMMA_5_8_D LEMMA_5_8_SLO LEMMA_5_8_SD LEMMA_5_8_CONTINUOUS
+5.9	Definition	The first piece	-	exk exgA exA exAm exPhi extheta0 exgamma	src/s5-example.ml:1996 src/s5-example.ml:2007 src/s5-example.ml:2010 src/s5-example.ml:2013 src/s5-example.ml:2016 src/s5-example.ml:2021 src/s5-example.ml:2026	-
+5.10	Lemma	(T7), (T8), (T9)	5.9, 5.1, 5.5, 1.5, 1.2(a), 1.2(b)	LEMMA_5_10_A LEMMA_5_10_B LEMMA_5_10_C LEMMA_5_10_D LEMMA_5_10_E	src/s5-example.ml:2084 src/s5-example.ml:2234 src/s5-example.ml:2360 src/s5-example.ml:2485 src/s5-example.ml:2786	-
+5.11	Theorem	The template	5.2, 5.4, 5.8, 5.10	THEOREM_5_11	src/s5-example.ml:2876	-
+5.12	Theorem	The horned sphere (compactness, choice)	5.11, 4.3, 2.6, 3.11, 3.12, 5.10	horned THEOREM_5_12	src/s5-example.ml:2898 src/s5-example.ml:2904	-
